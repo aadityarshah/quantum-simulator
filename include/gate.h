@@ -10,10 +10,10 @@
  */
 typedef struct {
     Operator op;
-    size_t num_qubits; /** Number of qubits involved in the operation, that is, all control and
-                          target qubits */
-    size_t* qubits;    /** Indices of qubits in the quantum circuit such that first control qubits
-                          appear and target qubits at the end*/
+    size_t num_control_qubits; /** Number of control qubits involved in the operation*/
+    size_t* control_qubits;    /** Ordered indices of control qubits in the quantum circuit*/
+    size_t num_target_qubits;  /** Number of target qubits involved in the operation*/
+    size_t* target_qubits;     /** Ordered indices of target qubits in the quantum circuit*/
 } Gate;
 
 /**
