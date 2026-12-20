@@ -1,4 +1,3 @@
-# Quantum Gates
 
 Quantum Gates are special unitary operators that act on a qubit to obtain specific states of it. We use single and multi qubit gates for the same. 
 
@@ -49,7 +48,7 @@ Another thing which could be thought about is adding specialised functions for p
 
 The aim is to implement an arbitrary $k$ qubits quantum gate on the provided $n$ qubits quantum state. For this, an algorithm is presented in an informal manner.
 
-Consider a $n$ qubit system provided as a quantum state represented by $S$, with $k-1$ control qubits with their indices representing the decimal equivalent of the binary representation of the computational basis states for the system which are stored in the first $q$ indices of `qubits` array and a target qubit's index at the end of the `qubits` array, with the size of `qubits` denoted by $k$.
+Consider a $n$ qubit system provided as a quantum state represented by $S$, with $c$ control qubits, $t$ control qubits, with their indices representing the decimal equivalent of the binary representation of the computational basis states for the system which are stored in the $q$ indices of `qubits` array (combined representation for control and target qubits) provided in order and the target qubits array, with the size of `qubits` denoted by $k$.
 
 Let's denote the array `qubits` by $Q$. Focus on the control qubits and target qubits. Our aim is to find combinations in which all the qubits in $S - Q$ have the same values and those in $Q$ differ progressively according to control qubits order. Then form a quantum state from these for the operator to act upon and then perform the action.
 
